@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7d1f25">
+  <meta name="description" content="Annapurna Traders, Pathardi Phata, Nashik — red chillies, whole spices, seeds, ground spices and masalas for retail customers and restaurants. Enquire for the Summer Harvest 2027 season.">
+  <title>Annapurna Traders | Red Chillies & Spices</title>
+  <style>
+    :root{--wine:#7d1f25;--deep:#481719;--gold:#d7ad59;--cream:#fbf7ed;--ink:#2d2521;--muted:#71665d;--white:#fff;--line:#eadfce}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+    a{color:inherit} .sans{font-family:Arial,Helvetica,sans-serif}
+    .topbar{background:var(--deep);color:#f9edda;text-align:center;padding:9px 16px;font:12px Arial,sans-serif;letter-spacing:.12em}
+    header{position:sticky;top:0;z-index:10;background:rgba(251,247,237,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    .nav{max-width:1160px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:54px;height:54px;object-fit:contain}.brand strong{display:block;color:var(--wine);font-size:21px;letter-spacing:.04em}.brand small{display:block;color:var(--muted);font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+    nav{display:flex;align-items:center;gap:25px;font:13px Arial,sans-serif}nav a{text-decoration:none;color:#443832}nav a:hover{color:var(--wine)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--wine);color:white;text-decoration:none;border:1px solid var(--wine);padding:12px 19px;border-radius:3px;font:13px Arial,sans-serif;letter-spacing:.04em;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:var(--deep);transform:translateY(-1px)}
+    .menu{display:none;background:none;border:1px solid var(--line);padding:8px 11px;color:var(--wine);font-size:20px}
+    .hero{max-width:1160px;margin:auto;padding:62px 22px 66px;display:grid;grid-template-columns:1fr .95fr;gap:48px;align-items:center}
+    .eyebrow{font:11px Arial,sans-serif;color:var(--wine);letter-spacing:.22em;text-transform:uppercase;font-weight:bold}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.03;font-weight:normal;color:var(--deep);margin:18px 0}
+    h1 em{color:var(--wine);font-weight:normal}
+    .hero p{font:16px/1.8 Arial,sans-serif;color:var(--muted);max-width:520px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn.secondary{background:transparent;color:var(--wine)}
+    .hero-image{position:relative}.hero-image img{width:100%;height:450px;object-fit:cover;border-radius:2px;display:block}
+    .image-note{position:absolute;bottom:18px;left:-18px;background:var(--cream);padding:15px 20px;border-left:3px solid var(--gold);box-shadow:0 8px 25px #2b160d18}
+    .image-note b{display:block;color:var(--wine);font-size:18px;font-weight:normal}.image-note span{font:11px Arial,sans-serif;color:var(--muted);letter-spacing:.1em}
+    .season{background:var(--wine);color:#fff5e7;padding:34px 22px}
+    .season-inner{max-width:1116px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .season h2{font-size:29px;font-weight:normal;margin:5px 0}.season p{font:14px/1.7 Arial,sans-serif;color:#f0d9ce;margin:0;max-width:650px}.season .eyebrow{color:var(--gold)}
+    .season .btn{background:var(--gold);border-color:var(--gold);color:var(--deep);white-space:nowrap}
+    section{padding:76px 22px}.wrap{max-width:1116px;margin:auto}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head h2{font-size:clamp(32px,4vw,45px);font-weight:normal;color:var(--deep);margin:9px 0}.section-head p{font:14px/1.8 Arial,sans-serif;color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-mark{background:#f1e8d7;padding:28px;text-align:center}.about-mark img{width:min(100%,310px);height:300px;object-fit:contain}.about-copy h2{font-size:40px;font-weight:normal;line-height:1.1;color:var(--deep);margin:12px 0 18px}.about-copy p{font:15px/1.9 Arial,sans-serif;color:var(--muted)}
+    .offerings{background:#f3ecdf}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--cream);padding:27px 24px;border:1px solid var(--line);min-height:205px}.card .num{font:11px Arial,sans-serif;color:var(--gold);letter-spacing:.2em}.card h3{font-size:24px;font-weight:normal;color:var(--wine);margin:18px 0 8px}.card p{font:13px/1.75 Arial,sans-serif;color:var(--muted);margin:0}
+    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.gallery-grid button{padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden;aspect-ratio:4/5}.gallery-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s}.gallery-grid button:hover img{transform:scale(1.045)}
+    .gallery-caption{text-align:center;color:var(--muted);font:12px Arial,sans-serif;margin-top:20px}
+    .supply{background:var(--deep);color:#fff3e4}.supply .section-head h2{color:#fff3e4}.supply .section-head p{color:#d6c2b4}.supply-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.supply-box{border:1px solid #8e5e55;padding:25px;display:flex;gap:16px;align-items:flex-start}.supply-box .symbol{font-size:27px;color:var(--gold)}.supply-box h3{font-size:22px;font-weight:normal;margin:0 0 5px}.supply-box p{font:13px/1.7 Arial,sans-serif;color:#d6c2b4;margin:0}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px}.contact-info h2{font-size:40px;font-weight:normal;color:var(--deep);line-height:1.1;margin:12px 0}.contact-info p{font:14px/1.8 Arial,sans-serif;color:var(--muted)}.detail{margin:20px 0;font:14px/1.7 Arial,sans-serif}.detail b{display:block;color:var(--wine);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    form{background:#f3ecdf;padding:28px;display:grid;gap:14px}label{font:12px Arial,sans-serif;color:#55483e}input,select,textarea{width:100%;margin-top:6px;padding:13px;border:1px solid #dfd1bd;background:#fffdf8;font:14px Arial,sans-serif;color:var(--ink);border-radius:2px}textarea{min-height:110px;resize:vertical}form button{cursor:pointer;justify-self:start}
+    footer{background:#321719;color:#e9d8c7;padding:25px 22px}.footer-inner{max-width:1116px;margin:auto;display:flex;justify-content:space-between;gap:20px;align-items:center;font:12px Arial,sans-serif}.footer-inner a{color:var(--gold);text-decoration:none}
+    .lightbox{display:none;position:fixed;inset:0;background:#170d0deF;z-index:30;align-items:center;justify-content:center;padding:25px}.lightbox.open{display:flex}.lightbox img{max-width:min(100%,1000px);max-height:88vh;object-fit:contain}.lightbox button{position:absolute;top:18px;right:22px;background:transparent;border:0;color:white;font-size:34px;cursor:pointer}
+    @media(max-width:800px){nav{display:none;position:absolute;top:78px;left:0;right:0;background:var(--cream);padding:20px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding-top:42px;gap:28px}.hero-image img{height:340px}.image-note{left:10px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:repeat(2,1fr)}.season-inner{align-items:flex-start;flex-direction:column}.supply-grid{grid-template-columns:1fr}}
+    @media(max-width:480px){.brand strong{font-size:18px}.hero{padding-left:18px;padding-right:18px}.hero-image img{height:290px}.cards{grid-template-columns:1fr}section{padding:58px 18px}.gallery-grid{gap:8px}.about-mark img{height:230px}.footer-inner{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <div class="topbar">PATHARDI PHATA · NASHIK · MAHARASHTRA</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home"><img src="assets/annapurna-traders-logo.png" alt="Annapurna Traders logo"><span><strong>ANNAPURNA TRADERS</strong><small>Red Chillies & Spices · Since 2015</small></span></a>
+      <nav id="navlinks"><a href="#about">Our Story</a><a href="#products">Products</a><a href="#gallery">Gallery</a><a href="#season">2027 Season</a><a href="#contact">Contact</a></nav>
+      <a class="nav-cta" href="#contact">Enquire Now</a>
+      <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">RETAIL SALES · DIRECT TO CUSTOMERS · SINCE 2015</div>
+        <h1>Bringing the <em>richness</em> of spices to every kitchen.</h1>
+        <p>A retail spices business selling directly to individual customers, homes and restaurants. Choose from red chillies, whole spices, seeds, ground spices and masalas.</p>
+        <div class="actions"><a class="btn" href="#contact">Enquire for 2027</a><a class="btn secondary" href="#products">Explore our range</a></div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/chilli-gallery-06.jpg" alt="Real photograph of dried red chillies from Annapurna Traders stock">
+        <div class="image-note"><b>From our stock to your kitchen</b><span>FOR HOMES · FOR RESTAURANTS</span></div>
+      </div>
+    </section>
+    <div class="season" id="season">
+      <div class="season-inner">
+        <div><div class="eyebrow">Looking ahead</div><h2>Summer Harvest & Spices Season 2027</h2><p>We are preparing for the upcoming summer harvest season. Get in touch to discuss your requirements, product preferences and planned quantities for the 2027 season. Availability is seasonal and will be confirmed at the time of enquiry.</p></div>
+        <a class="btn" href="#contact">Register your interest</a>
+      </div>
+    </div>
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="about-mark"><img src="assets/annapurna-traders-logo.png" alt="Annapurna Traders emblem"></div>
+        <div class="about-copy"><div class="eyebrow">Our company</div><h2>Rooted in trade.<br>Focused on quality.</h2><p>Annapurna Traders is a spices business based at Pathardi Phata, Nashik, Maharashtra. Since 2015, we have been a retail spices business selling directly to individual customers, households and restaurants.</p><p>Customers can contact us directly for their home or restaurant kitchen requirements. We work with seasonal harvest cycles and welcome enquiries from families, home cooks and restaurant owners.</p></div>
+      </div>
+    </section>
+    <section class="offerings" id="products">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">What we offer</div><h2>Our Product Range</h2><p>A varied selection for everyday home cooking and restaurant kitchens.</p></div>
+        <div class="cards">
+          <article class="card"><div class="num">01 / RED CHILLIES</div><h3>Whole Red Chillies</h3><p>Multiple varieties and grades, with stemmed and stemless options. Seasonal availability; enquire for current and upcoming harvest details.</p></article>
+          <article class="card"><div class="num">02 / WHOLE SPICES</div><h3>Whole Spices & Seeds</h3><p>A range of 24 types of whole spices and seeds available for direct retail purchase by home customers and restaurants.</p></article>
+          <article class="card"><div class="num">03 / POWDERS & BLENDS</div><h3>Ground Spices & Masalas</h3><p>Ground spice products and masalas for everyday cooking and professional kitchens.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="gallery">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">A look at our stock</div><h2>From Our Gallery</h2><p>Real photographs from our chilli stock and trade activity. Product availability and appearance may vary by season and lot.</p></div>
+        <div class="gallery-grid">
+          <button type="button" aria-label="View gallery photograph 1"><img src="assets/chilli-gallery-01.jpg" alt="Dried red chillies in bulk"></button>
+          <button type="button" aria-label="View gallery photograph 2"><img src="assets/chilli-gallery-02.jpg" alt="Red chillies being handled in a market setting"></button>
+          <button type="button" aria-label="View gallery photograph 3"><img src="assets/chilli-gallery-03.jpg" alt="Whole dried red chillies in a sack"></button>
+          <button type="button" aria-label="View gallery photograph 4"><img src="assets/chilli-gallery-04.jpg" alt="Close-up of dried whole red chillies"></button>
+          <button type="button" aria-label="View gallery photograph 5"><img src="assets/chilli-gallery-05.jpg" alt="Red chillies stored in a woven sack"></button>
+          <button type="button" aria-label="View gallery photograph 6"><img src="assets/chilli-gallery-06.jpg" alt="Bulk dried red chillies"></button>
+          <button type="button" aria-label="View gallery photograph 7"><img src="assets/chilli-gallery-07.jpg" alt="Dried chillies in a large stock bag"></button>
+          <button type="button" aria-label="View gallery photograph 8"><img src="assets/chilli-gallery-08.jpg" alt="Red chillies ready for trade"></button>
+        </div>
+        <div class="gallery-caption">Select any photograph to view it larger.</div>
+      </div>
+    </section>
+    <section class="supply">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Who we serve</div><h2>For Homes & Restaurants</h2><p>Our business is retail: customers buy directly from Annapurna Traders for their homes and restaurant kitchens.</p></div>
+        <div class="supply-grid">
+          <div class="supply-box"><div class="symbol">✦</div><div><h3>Direct Retail for Homes</h3><p>Individuals and families can buy directly from us for everyday home cooking, including chillies, whole spices, seeds, ground spices and masalas.</p></div></div>
+          <div class="supply-box"><div class="symbol">✦</div><div><h3>Direct Retail for Restaurants</h3><p>Restaurants can purchase directly from Annapurna Traders for their kitchen requirements, including chillies, spices, seeds and masalas.</p></div></div>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-info"><div class="eyebrow">Get in touch</div><h2>Let's plan for the season.</h2><p>Tell us what you are looking for and our team can discuss product options, quantities and seasonal availability.</p>
+          <div class="detail"><b>Business</b>Annapurna Traders</div>
+          <div class="detail"><b>Business owner</b>Dipali Chothave</div>
+          <div class="detail"><b>Phone / WhatsApp</b><a href="tel:+919503599333">+91 95035 99333</a> · <a href="https://wa.me/919503599333" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+          <div class="detail"><b>Email</b><a href="mailto:dipalichothave@gmail.com">dipalichothave@gmail.com</a></div>
+          <div class="detail"><b>Location</b>Pathardi Phata, Nashik, Maharashtra, India</div>
+          <div class="detail"><b>Business model</b>Retail · Direct sales to home customers and restaurants</div>
+          <div class="detail"><b>Season</b>Summer Harvest & Spices Season 2027</div>
+        </div>
+        <form id="enquiryForm">
+          <label>Your name<input name="name" autocomplete="name" required placeholder="Name"></label>
+          <label>Business type<select name="buyer" required><option value="">Select one</option><option>Home / Individual customer</option><option>Restaurant</option><option>Other</option></select></label>
+          <label>What are you interested in?<select name="interest"><option>Red chillies</option><option>Whole spices and seeds</option><option>Ground spices and masalas</option><option>Multiple product categories</option></select></label>
+          <label>Requirement / message<textarea name="message" placeholder="Share your products, approximate quantity and timing"></textarea></label>
+          <button class="btn" type="submit">Prepare Enquiry</button>
+          <small class="sans" style="color:#71665d">Your enquiry will be prepared in your email app and addressed to Annapurna Traders.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><span>© <span id="year"></span> Annapurna Traders · Since 2015</span><span>Pathardi Phata, Nashik, Maharashtra, India</span><a href="#home">Back to top ↑</a></div></footer>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image"><button id="closeLightbox" aria-label="Close image">×</button><img id="lightboxImg" alt="Expanded gallery photograph"></div>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const lightbox=document.getElementById('lightbox'), lightboxImg=document.getElementById('lightboxImg');
+    document.querySelectorAll('.gallery-grid button').forEach(btn=>btn.addEventListener('click',()=>{lightboxImg.src=btn.querySelector('img').src;lightbox.classList.add('open');}));
+    function closeBox(){lightbox.classList.remove('open');lightboxImg.src='';}
+    document.getElementById('closeLightbox').addEventListener('click',closeBox);
+    lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeBox();});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBox();});
+    document.getElementById('enquiryForm').addEventListener('submit',e=>{
+      e.preventDefault();const d=new FormData(e.currentTarget);
+      const body=`Name: ${d.get('name')}%0D%0ABusiness type: ${d.get('buyer')}%0D%0AInterested in: ${d.get('interest')}%0D%0AMessage: ${d.get('message')}`;
+      window.location.href=`mailto:dipalichothave@gmail.com?subject=${encodeURIComponent('Annapurna Traders - Season 2027 Enquiry')}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
